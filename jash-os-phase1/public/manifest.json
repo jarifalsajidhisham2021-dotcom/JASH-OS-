@@ -1,0 +1,10 @@
+{
+  "name": "JASH OS",
+  "short_name": "JASH OS",
+  "description": "Personal academic and life-management workspace",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#0b1020",
+  "icons": []
+}
