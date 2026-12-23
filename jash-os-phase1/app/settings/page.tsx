@@ -210,11 +210,12 @@ export default function SettingsPage() {
         return;
       }
 
-      entries.forEach(([key, value]) => {
-  if (typeof value === "string") {
-    localStorage.setItem(key, value);
-  }
-});
+      // The validation above guarantees every backup value is a string.
+      const validEntries = entries as [string, string][];
+
+      validEntries.forEach(([key, value]) => {
+        localStorage.setItem(key, value);
+      });
 
       const restoredTheme = backup.data["jash-os-theme-v1"];
 
