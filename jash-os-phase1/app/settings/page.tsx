@@ -211,8 +211,10 @@ export default function SettingsPage() {
       }
 
       entries.forEach(([key, value]) => {
-        localStorage.setItem(key, value);
-      });
+  if (typeof value === "string") {
+    localStorage.setItem(key, value);
+  }
+});
 
       const restoredTheme = backup.data["jash-os-theme-v1"];
 
