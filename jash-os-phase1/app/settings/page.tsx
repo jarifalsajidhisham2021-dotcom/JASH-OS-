@@ -210,7 +210,10 @@ export default function SettingsPage() {
         return;
       }
 
-      entries.forEach(([key, value]) => {
+      // The validation above guarantees every backup value is a string.
+      const validEntries = entries as [string, string][];
+
+      validEntries.forEach(([key, value]) => {
         localStorage.setItem(key, value);
       });
 
